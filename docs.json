@@ -73,12 +73,12 @@
         {
           "anchor": "Documentation",
           "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "icon": "notebook-tabs"
         },
         {
           "anchor": "Community",
           "href": "https://mintlify.com/community",
-          "icon": "slack"
+          "icon": "person-standing"
         },
         {
           "anchor": "Blog",
@@ -98,11 +98,21 @@
   },
   "fonts": {
     "heading": {
-      "family": "Instrument Serif"
+      "family": "Goudy Bookletter 1911"
     },
     "body": {
       "family": "Nunito"
     }
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFF0",
+      "dark": "#0F3A27"
+    },
+    "decoration": "gradient"
+  },
+  "icons": {
+    "library": "lucide"
   },
   "navbar": {
     "links": [
